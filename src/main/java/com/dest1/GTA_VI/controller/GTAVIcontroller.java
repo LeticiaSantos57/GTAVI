@@ -24,8 +24,8 @@ public class GTAVIcontroller {
         return repository.save(gta);
     }
 
-    @DeleteMapping
-    public string deletar(int id){
+    @DeleteMapping("/id{id}")
+    public string deletar(@PathVariable int id){
         repository.deleteAllById(id);
         return "deletado com sucesso!";
     }
